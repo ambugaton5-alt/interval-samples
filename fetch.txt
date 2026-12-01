@@ -6,3 +6,13 @@ listings https://zenodo.org/api/records/14963133 guitar-techs-14963133.json
 
 # player 2's single notes: a second take of every string and fret for the lead guitar (player 1's are in Interval)
 guitar-techs https://zenodo.org/api/records/14963133/files/P2_singlenotes.zip/content P2_singlenotes.zip
+
+# survey listings (metadata only), to choose the packs from
+listings https://api.github.com/orgs/sfzinstruments/repos?per_page=100&page=1 sfzinstruments-1.json
+listings https://api.github.com/orgs/sfzinstruments/repos?per_page=100&page=2 sfzinstruments-2.json
+listings https://api.github.com/orgs/freepats/repos?per_page=100 freepats.json
+listings https://api.github.com/orgs/DrumGizmo/repos?per_page=100 drumgizmo-gh.json
+listings https://freepats.zenvoid.org/sf2/ freepats-sf2-index.html
+listings https://www.openair.hosted.york.ac.uk/?page_id=36 openair-index.html
+listings https://drumgizmo.org/wiki/doku.php?id=kits drumgizmo-kits.html
+listings https://zenodo.org/api/records?q=guitar%20samples%20OR%20%22multisample%22&size=50 zenodo-search.json
