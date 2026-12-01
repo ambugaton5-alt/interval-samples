@@ -16,3 +16,12 @@ listings https://freepats.zenvoid.org/sf2/ freepats-sf2-index.html
 listings https://www.openair.hosted.york.ac.uk/?page_id=36 openair-index.html
 listings https://drumgizmo.org/wiki/doku.php?id=kits drumgizmo-kits.html
 listings https://zenodo.org/api/records?q=guitar%20samples%20OR%20%22multisample%22&size=50 zenodo-search.json
+
+# OpenAIR (Audiolab, University of York; CC BY 4.0): folder listings, to choose the rooms and halls from
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/?C=N;O=A openair-irs.html
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/jack-lyons-concert-hall-university-york/ openair-jack-lyons.html
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/dixon-studio-theatre-university-york/ openair-dixon.html
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/usina-del-arte-symphony-hall/ openair-usina.html
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/central-hall-university-york/ openair-central-hall.html
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/york-guildhall-council-chamber/ openair-guildhall.html
+listings https://webfiles.york.ac.uk/OPENAIR/IRs/st-margarets-church-national-centre-early-music/ openair-st-margarets.html
