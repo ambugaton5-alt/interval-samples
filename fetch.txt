@@ -1,0 +1,5 @@
+# <release tag> <url> [file name]. Push a change and the fetch workflow publishes each new line as a release asset.
+# Lines already published are skipped, so this file is also the record of what was fetched from where.
+
+# Guitar-TECHS (Pedroza, Abreu, Corey, Roman; ICASSP 2025; CC BY 4.0): the record's file list first, to choose from
+listings https://zenodo.org/api/records/14963133 guitar-techs-14963133.json

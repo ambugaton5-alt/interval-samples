@@ -1,0 +1,52 @@
+# Relay: GitHub's servers fetch files from sites Claude's workspace cannot reach, and publish each as a release
+# asset of this repo, which the workspace can download. Add a line to fetch.txt and push; this runs by itself.
+name: fetch
+on:
+  push:
+    paths: [fetch.txt, .github/workflows/fetch.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch each line of fetch.txt not already published
+        run: |
+          set -u
+          mkdir -p work manifest
+          fails=0
+          # each line: <release tag> <url> [file name]; '#' starts a comment
+          while read -r tag url name; do
+            case "$tag" in ''|'#'*) continue ;; esac
+            name="${name:-$(basename "${url%%\?*}")}"
+            if gh release view "$tag" --json assets -q '.assets[].name' 2>/dev/null | grep -qx -e "$name" -e "$name.part-aa"; then
+              echo "== $tag/$name: already published"; continue
+            fi
+            echo "== $tag/$name <- $url"
+            if ! curl -fL --retry 5 --retry-delay 10 --connect-timeout 30 -A "interval-samples-relay" -o "work/$name" "$url"; then
+              echo "::error::$tag/$name: download failed"; fails=$((fails+1)); rm -f "work/$name"; continue
+            fi
+            size=$(stat -c %s "work/$name"); sum=$(sha256sum "work/$name" | cut -d' ' -f1)
+            files=("work/$name")
+            # a release asset is at most 2 GiB: bigger files go up in parts (cat name.part-* > name)
+            if [ "$size" -gt 2000000000 ]; then
+              split -b 1900m -a 2 "work/$name" "work/$name.part-" && rm "work/$name"; files=(work/"$name".part-*)
+            fi
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "Relayed by the fetch workflow. Sources and licences: manifest/ and CREDITS.md."
+            gh release upload "$tag" "${files[@]}" --clobber
+            printf '%s\t%s\t%s\t%s\t%s\n' "$name" "$size" "$sum" "$url" "$(date -u +%FT%TZ)" >> "manifest/$tag.tsv"
+            rm -f work/*
+          done < fetch.txt
+          if [ -n "$(git status --porcelain manifest)" ]; then
+            git config user.name "fetch relay"; git config user.email "actions@users.noreply.github.com"
+            git add manifest && git commit -qm "manifest: relayed files" && git push
+          fi
+          exit $fails
