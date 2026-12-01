@@ -3,3 +3,6 @@
 
 # Guitar-TECHS (Pedroza, Abreu, Corey, Roman; ICASSP 2025; CC BY 4.0): the record's file list first, to choose from
 listings https://zenodo.org/api/records/14963133 guitar-techs-14963133.json
+
+# player 2's single notes: a second take of every string and fret for the lead guitar (player 1's are in Interval)
+guitar-techs https://zenodo.org/api/records/14963133/files/P2_singlenotes.zip/content P2_singlenotes.zip
