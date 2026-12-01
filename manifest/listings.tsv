@@ -3,3 +3,10 @@ sfzinstruments-1.json	459011	9cd482c59204cef6d58c1e6478dd698a5bef59a54ed881152d1
 sfzinstruments-2.json	2	4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945	https://api.github.com/orgs/sfzinstruments/repos?per_page=100&page=2	2026-12-01T23:09:30Z
 freepats.json	250189	6ed1bacbb94386d0062205c60fc51cd0a18cfe272c50187da1ea3d26109f4c11	https://api.github.com/orgs/freepats/repos?per_page=100	2026-12-01T23:09:33Z
 drumgizmo-kits.html	18226	70fe6febf6283f70c337c53a87d24371e9386e20a4ece0c29f020a9aa7c2a8c9	https://drumgizmo.org/wiki/doku.php?id=kits	2026-12-01T23:09:39Z
+openair-irs.html	20859	3b0445d13c44b8a3a8752df19df19ad677bffb045e8ebf3c7bf52d620ff31749	https://webfiles.york.ac.uk/OPENAIR/IRs/?C=N;O=A	2026-12-01T23:46:30Z
+openair-jack-lyons.html	5506	5b422c88dfd680b9e1200b1a6716def2c72965097726ce04005f037b5a2da3ba	https://webfiles.york.ac.uk/OPENAIR/IRs/jack-lyons-concert-hall-university-york/	2026-12-01T23:46:32Z
+openair-dixon.html	5497	7174ad208119bc6e82da8526ff3661d14ce90b6a04a4930d81a37ad1d4f1a66a	https://webfiles.york.ac.uk/OPENAIR/IRs/dixon-studio-theatre-university-york/	2026-12-01T23:46:34Z
+openair-usina.html	5919	cd1c8141a5ebd3e4a963dfa8fef2039cf785c8615cf91acfd8c605207d8218b8	https://webfiles.york.ac.uk/OPENAIR/IRs/usina-del-arte-symphony-hall/	2026-12-01T23:46:36Z
+openair-central-hall.html	5473	ee4902a58a9ea89ba91a3749123fef99b533cfff68fa1d1e562a40d94ea861e9	https://webfiles.york.ac.uk/OPENAIR/IRs/central-hall-university-york/	2026-12-01T23:46:39Z
+openair-guildhall.html	5479	e65278822a9c386194f4a6fff1a857ab163f5e581ab8b15e8cd4fcf3df53104c	https://webfiles.york.ac.uk/OPENAIR/IRs/york-guildhall-council-chamber/	2026-12-01T23:46:41Z
+openair-st-margarets.html	5753	063daf588f552f19f504fe7dcc2f10d16786dbfb7380c12e4612e8a7f72e80fc	https://webfiles.york.ac.uk/OPENAIR/IRs/st-margarets-church-national-centre-early-music/	2026-12-01T23:46:43Z
