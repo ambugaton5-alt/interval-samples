@@ -46,3 +46,11 @@ listings https://zenodo.org/api/records/3371780 guitarset-3371780.json
 guitarset https://zenodo.org/api/records/3371780/files/annotation.zip/content annotation.zip
 guitarset https://zenodo.org/api/records/3371780/files/audio_mono-pickup_mix.zip/content audio_mono-pickup_mix.zip
 guitarset https://zenodo.org/api/records/3371780/files/audio_mono-mic.zip/content audio_mono-mic.zip
+
+# Weimar Jazz Database v2.1 (Jazzomat Research Project, HfM Weimar; Open Database License, ODbL 1.0): 456 transcribed
+# jazz solos with beats and chords, for the improv partner's phrasing statistics and short shared licks
+wjazzd https://jazzomat.hfm-weimar.de/download/downloads/wjazzd.db wjazzd.db
+
+# Chordonomicon (Kantarelis, Thomas, Lyberatos, Dervakos, Stamou, 2024; MIT): chord progressions of 666,000 songs with
+# genre and section labels, for counting which progressions each genre uses (counts only, no song is copied)
+chordonomicon https://huggingface.co/datasets/ailsntua/Chordonomicon/resolve/main/chordonomicon_v2.csv chordonomicon_v2.csv
