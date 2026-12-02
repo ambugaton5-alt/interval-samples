@@ -32,3 +32,17 @@ openair https://webfiles.york.ac.uk/OPENAIR/IRs/usina-del-arte-symphony-hall/usi
 openair https://webfiles.york.ac.uk/OPENAIR/IRs/jack-lyons-concert-hall-university-york/jack-lyons-concert-hall-university-york.zip
 openair https://webfiles.york.ac.uk/OPENAIR/IRs/dixon-studio-theatre-university-york/dixon-studio-theatre-university-york.zip
 openair https://webfiles.york.ac.uk/OPENAIR/IRs/hendrix-hall/hendrix-hall.zip
+
+# Guitar-TECHS, for the lead guitar's rebuild: real bends, vibrato and harmonics (techniques), real connected playing
+# (scales, music), and player 1's single notes again for the miked-amp reference
+guitar-techs https://zenodo.org/api/records/14963133/files/P1_techniques.zip/content P1_techniques.zip
+guitar-techs https://zenodo.org/api/records/14963133/files/P3_music.zip/content P3_music.zip
+guitar-techs https://zenodo.org/api/records/14963133/files/P1_singlenotes.zip/content P1_singlenotes.zip
+guitar-techs https://zenodo.org/api/records/14963133/files/P1_scales.zip/content P1_scales.zip
+guitar-techs https://zenodo.org/api/records/14963133/files/P2_techniques.zip/content P2_techniques.zip
+
+# GuitarSet (Xi, Bittner, Pauwels, Ye, Bello; ISMIR 2018; CC BY 4.0): real improvised solos with note annotations
+listings https://zenodo.org/api/records/3371780 guitarset-3371780.json
+guitarset https://zenodo.org/api/records/3371780/files/annotation.zip/content annotation.zip
+guitarset https://zenodo.org/api/records/3371780/files/audio_mono-pickup_mix.zip/content audio_mono-pickup_mix.zip
+guitarset https://zenodo.org/api/records/3371780/files/audio_mono-mic.zip/content audio_mono-mic.zip
