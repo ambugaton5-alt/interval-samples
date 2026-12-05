@@ -46,6 +46,9 @@ listings https://zenodo.org/api/records/3371780 guitarset-3371780.json
 guitarset https://zenodo.org/api/records/3371780/files/annotation.zip/content annotation.zip
 guitarset https://zenodo.org/api/records/3371780/files/audio_mono-pickup_mix.zip/content audio_mono-pickup_mix.zip
 guitarset https://zenodo.org/api/records/3371780/files/audio_mono-mic.zip/content audio_mono-mic.zip
+# each string on its own channel (bleed removed): how loud each string is inside a strum, by direction, for the
+# band guitarist's hand (interval: dev/project/research/strum-anatomy.md). 3.6 GB, published in two parts
+guitarset https://zenodo.org/api/records/3371780/files/audio_hex-pickup_debleeded.zip/content audio_hex-pickup_debleeded.zip
 
 # Weimar Jazz Database v2.1 (Jazzomat Research Project, HfM Weimar; Open Database License, ODbL 1.0): 456 transcribed
 # jazz solos with beats and chords, for the improv partner's phrasing statistics and short shared licks
