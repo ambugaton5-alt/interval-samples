@@ -57,3 +57,4 @@ wjazzd https://jazzomat.hfm-weimar.de/download/downloads/wjazzd.db wjazzd.db
 # Chordonomicon (Kantarelis, Thomas, Lyberatos, Dervakos, Stamou, 2024; MIT): chord progressions of 666,000 songs with
 # genre and section labels, for counting which progressions each genre uses (counts only, no song is copied)
 chordonomicon https://huggingface.co/datasets/ailsntua/Chordonomicon/resolve/main/chordonomicon_v2.csv chordonomicon_v2.csv
+gmd https://storage.googleapis.com/magentadata/datasets/groove/groove-v1.0.0-midionly.zip
