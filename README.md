@@ -8,3 +8,4 @@ release assets, which the workspace can download.
   publishes each new line. Files over 2 GB go up in parts (`cat name.part-* > name`).
 - `manifest/<tag>.tsv`: what was published, with size, SHA-256, source and date.
 - `CREDITS.md`: sources and licences. Only freely licensed material (CC0, CC BY, and the like) goes here.
+gmd https://storage.googleapis.com/magentadata/datasets/groove/groove-v1.0.0-midionly.zip
