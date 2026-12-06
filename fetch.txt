@@ -58,3 +58,22 @@ wjazzd https://jazzomat.hfm-weimar.de/download/downloads/wjazzd.db wjazzd.db
 # genre and section labels, for counting which progressions each genre uses (counts only, no song is copied)
 chordonomicon https://huggingface.co/datasets/ailsntua/Chordonomicon/resolve/main/chordonomicon_v2.csv chordonomicon_v2.csv
 gmd https://storage.googleapis.com/magentadata/datasets/groove/groove-v1.0.0-midionly.zip
+# University of Iowa Musical Instrument Samples (Lawrence Fritts, Electronic Music Studios): free for any project,
+# without restrictions. The instrument pages first, to choose the recordings from
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViolin2012.html iowa-violin.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISViola2012.html iowa-viola.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISCello2012.html iowa-cello.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISDoubleBass2012.html iowa-doublebass.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbTrumpet2012.html iowa-trumpet.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTenorTrombone2012.html iowa-tenortrombone.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassTrombone2012.html iowa-basstrombone.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISHorn2012.html iowa-horn.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISTuba2012.html iowa-tuba.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISFlute2012.html iowa-flute.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbClarinet2012.html iowa-clarinet.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISOboe2012.html iowa-oboe.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBassoon2012.html iowa-bassoon.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISEbAltoSaxophone2012.html iowa-altosax.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISBbSopranoSaxophone2012.html iowa-sopranosax.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISVibraphone2012.html iowa-vibraphone.html
+listings https://theremin.music.uiowa.edu/MIS-Pitches-2012/MISMarimba2012.html iowa-marimba.html
